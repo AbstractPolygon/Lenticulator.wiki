@@ -1,6 +1,6 @@
 # Lenticulator
 
-Lenticulator turns a set of images into an **interlaced print for lenticular lenses**, for 3D (depth) or animation/flip effects. It runs in a web browser and as a desktop app for Windows, macOS and Linux.
+Lenticulator turns a set of images into an **interlaced print for lenticular lenses**, for 3D (depth) or animation/flip effects. It runs in a web browser and as a desktop app for Windows, macOS and Linux. All processing happens on your computer; images are never uploaded.
 
 ![Lenticulator with a 3D sample loaded](images/overview.jpg)
 
